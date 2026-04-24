@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 69b49585e82174edeb8558a24ab92b91
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - PuzzleSolveNoise: {instanceID: 0}
+  - LightRayPrefab: {fileID: 1614781612756282360, guid: ff4b02724ca2874cebdef6558dc9d67d, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
